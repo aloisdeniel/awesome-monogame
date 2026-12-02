@@ -129,6 +129,7 @@ Inspired by [awesome-xamarin](https://github.com/benoitjadinon/awesome-xamarin)
 
 ## Samples
 * [XNAGameStudio](https://github.com/SimonDarksideJ/XNAGameStudio) - ![GitHub stars](https://img.shields.io/github/stars/SimonDarksideJ/XNAGameStudio.svg) - The Education library from XNA Game Studios, valuable for MonoGame Developers for advanced samples.
+* [King's Valley II](https://github.com/wagenheimer/kings-valley-2) - ![GitHub stars](https://img.shields.io/github/stars/wagenheimer/kings-valley-2.svg) - A complete open-source game built with MonoGame, Nez and Gum, with cartridge data extraction, 60 stages and a built-in level editor.
 
 ## License
 
